@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}
+Bridgeon
+{% endblock %}
+
+{% block content %}
+
+<div class="position-relative">
+    <img src="{% static 'images/pic1.jpg' %}" alt="Bridgeon picture" class="img-fluid w-100 vh-100" style="object-fit: cover;">
+    
+    
+    <div class="position-absolute top-50 start-50 translate-middle text-center text-white" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.7);">
+        <h1 class="display-3 fw-bold">Welcome to Bridgeon</h1>
+        <p class="lead mb-4">Your Gateway to a Successful IT Career in Kerala</p>
+        <a href="{% url 'about' %}" class="btn btn-primary btn-lg">Learn More</a>
+    </div>
+</div>
+{% endblock %}

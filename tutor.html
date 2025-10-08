@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row g-4">
+        {% for t in tutor %}
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0 text-center">
+                <img src="{{ t.tutor_img.url }}" class="card-img-top mx-auto mt-3 rounded-circle" alt="{{ t.tutor_name }}" style="width: 120px; height: 120px; object-fit: cover;">
+                <div class="card-body">
+                    <h4 class="card-title text-primary fw-bold">{{ t.tutor_name }}</h4>
+                    <p class="card-text"><strong>Specialization:</strong> {{ t.tutor_spec }}</p>
+                    <p class="card-text"><strong>Department:</strong> {{ t.dep_name }}</p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+            <h1 class="mb-4 fw-bold" style="color: #0d6efd;">About Us</h1>
+            <p class="lead mb-4">
+                <strong>Bridgeon</strong> is a leading IT Training Institute in Kerala, trusted by more than 500 students for high-quality certified IT courses. We currently have software training hubs in <strong>Calicut, Manjeri, and Kochi</strong>.
+            </p>
+            <p class="mb-4">
+                <span class="fw-semibold" style="font-size: 1.2rem;">Want to Build a Career in IT?</span><br>
+                Building a career in IT is possible for anyone with our <strong>Bridgeon training programs</strong>. Recognized as the best IT training institute in Kerala, we help you secure an IT job in just 4–8 months through expert-led courses in:
+            </p>
+            <ul class="list-group list-group-flush text-start mb-4">
+                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Web Development</li>
+                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> App Development</li>
+                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Software Testing</li>
+                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Data Analytics</li>
+                <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i> Data Science</li>
+            </ul>
+            <a href="{% url 'contact' %}" class="btn btn-primary btn-lg">Contact now</a>
+        </div>
+    </div>
+</div>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+{% endblock %}

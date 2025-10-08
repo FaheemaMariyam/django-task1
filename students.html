@@ -1,0 +1,18 @@
+{% extends 'base.html'%}
+{% block title %}
+home
+{% endblock%}
+{%block content%}
+<h1>Students List</h1>
+<ul>
+ {% for student in studentslist%}
+
+    <li>
+        <a href="{% url 'student_details' student.id%}">Name:{{student.name}}</a> 
+        
+    </li>
+ 
+ {%endfor%}
+</ul>
+
+{%endblock%}
